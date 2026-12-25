@@ -11,7 +11,12 @@ st.markdown(
     .block-container { max-width: 1100px; padding-top: 2.4rem; padding-bottom: 3rem; }
     .eyebrow { color: #56708f; font-size: .78rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
     .intro { color: #526173; font-size: 1.05rem; max-width: 760px; }
-    div[data-testid="stMetric"] { background: #f4f7fb; border: 1px solid #e4eaf2; padding: 1rem 1.2rem; border-radius: 12px; }
+    .stApp div[data-testid="stMetric"] {
+        background: #e8f1ff !important;
+        border: 1px solid #bfd5f3;
+        padding: 1rem 1.2rem;
+        border-radius: 12px;
+    }
     </style>
     """,
     unsafe_allow_html=True,

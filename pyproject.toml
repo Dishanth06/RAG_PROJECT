@@ -1,0 +1,14 @@
+[project]
+name = "offline-rag-answer-evaluator"
+version = "0.1.0"
+description = "A local Streamlit app for semantic answer comparison with optional course notes."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "scikit-learn",
+    "sentence-transformers",
+    "streamlit",
+]
+
+[tool.uv]
+package = false
